@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corfimação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="pegardados()">
+    <header>
+        <h1>Confirmação</h1>
+    </header>
+    <section>
+        <table class="confirmacao">
+            <tr><td><strong>Nome: </strong></td><td id="resnome"></td></tr>
+            <tr><td><strong>Sobrenome: </strong></td><td id="ressobrenome"></td></tr>
+            <tr><td><strong>Email: </strong></td><td id="resemail"></td></tr>
+            <tr><td><strong>Idade: </strong></td><td id="residade"></td></tr>
+        </table>
+        <button onclick="window.location.href='form.html'">Cancelar</button><button onclick="confirmar()">Confirmar</button>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
